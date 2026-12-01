@@ -9,10 +9,12 @@ export const WHATSAPP_URL = `https://api.whatsapp.com/send?phone=${WHATSAPP_PHON
   "Olá! Tenho uma dúvida sobre o livro O Preço da Liderança",
 )}`;
 
-// Valor do livro: 12 x de R$ 7,60 ou R$ 73,50 à vista.
-export const PRICE_OFFER = "12 x de R$ 7,60 *";
-export const PRICE_INSTALLMENTS = "Ou R$ 73,50 à vista";
-export const PRICE_FAQ = "R$ 73,50";
+// Valor do livro: de R$ 147 por R$ 97 (confirmado pelo cliente em 01/12).
+// Parcelamento: preencher quando o valor das parcelas de R$ 97 for definido na Hotmart (vazio = não exibe).
+export const PRICE_FROM = "R$ 147";
+export const PRICE_OFFER = "R$ 97";
+export const PRICE_INSTALLMENTS = "";
+export const PRICE_FAQ = "R$ 97";
 
 // Imagens (public/). Sem capa, a página renderiza a capa em CSS; sem foto, mostra um espaço reservado.
 export const IMAGES = {

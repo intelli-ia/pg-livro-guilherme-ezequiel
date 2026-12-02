@@ -1,7 +1,7 @@
 export const BOOK_TITLE = "O Preço da Liderança";
 export const AUTHOR = "Guilherme Ezequiel";
 
-export const CHECKOUT_URL = "https://pay.hotmart.com/G108218108E?checkoutMode=10&bid=1795281429769&offDiscount=livro50";
+export const CHECKOUT_URL = "https://pay.hotmart.com/G108218108E?checkoutMode=10&_gl=1*1irqlu1*_gcl_aw*R0NMLjE3OTI1ODY1NDkuRUFJYUlRb2JDaE1JeVlIU3JaSExsd01WdEZSSUFCMWI0Q1liRUFBWUFTQUFFZ0pUUFBEX0J3RQ..*_gcl_au*MTQyMzA1NDY5Mi4xNzkyNTg2NTUw*FPAU*MTQyMzA1NDY5Mi4xNzkyNTg2NTUw*_ga*MTcwMzk0MDMyNi4xNzkyNTg2NTQ5*_ga_GQH2V1F11Q*czE3OTYxNTkxMjMkbzE3JGcxJHQxNzk2MTU5NTMxJGo1MCRsMSRoMjQyNDkyMzUx&bid=1796159542583";
 
 // TODO: trocar pelo número real do WhatsApp do cliente (DDI + DDD + número, só dígitos)
 const WHATSAPP_PHONE = "5500000000000";
